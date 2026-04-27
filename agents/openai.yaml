@@ -1,4 +1,4 @@
 interface:
   display_name: "原型转 UI 说明"
-  short_description: "把高保真原型整理成可拆分、可实现、可验收的 UI 说明"
-  default_prompt: "使用 $prototype-to-ui-spec，根据这组高保真原型图输出可直接交付前端开发的 UI 设计说明，明确核心页面、复用组件、状态交互、实现切片和浏览器验收锚点。"
+  short_description: "把高保真原型图整理成前端可直接实现的 UI 设计说明文档"
+  default_prompt: "使用 $prototype-to-ui-spec，根据这份高保真原型图输出可直接交付前端开发的 UI 设计说明。"
